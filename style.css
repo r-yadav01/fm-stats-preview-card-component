@@ -43,7 +43,7 @@ article {
 }
 
 /* creating a psuedoelement as the first direct child of .img-container  */
-.img-container::after {
+.img-container::before {
   content: '';
   position: absolute;
   inset: 0;
@@ -120,7 +120,7 @@ h1 {
   }
 
   /* why is this declaration working? */
-  .img-container::after {
+  .img-container::before {
     margin-bottom: -32px;
   }
 
